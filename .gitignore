@@ -1,0 +1,5 @@
+test/
+*.exp
+*.lib
+*.obj
+*.dll
